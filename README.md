@@ -7,7 +7,4 @@ The `coralreefwatech_download.R` function can be used to download data in monthl
 ## Usage
 
 1. Install the required R packages: `tidyverse`, `lubridate`, `furrr`, `future`, and `arrow`.
-2. Use the `download_crw` function from the `coralreefwatch_download.R` script in your own R script.
-3. See `example.R` for a full example.
-
-
+2. Use the `download_crw` function from the `coralreefwatch_download.R` script in your own R script. See `example.R` for a full example.
